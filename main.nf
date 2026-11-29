@@ -2,8 +2,7 @@ import groovy.json.JsonException
 import groovy.json.JsonSlurper
 
 // nf-schema drives declarative parameter validation and schema-generated --help
-// from nextflow_schema.json. This replaces the former hand-rolled
-// `if (params.x == '') error(...)` cascade. See nextflow.config for the plugin pin.
+// from nextflow_schema.json. See nextflow.config for the plugin pin.
 include { validateParameters; paramsHelp } from 'plugin/nf-schema'
 
 final List REQUIRED_RUNTIME_IMAGE_KEYS = [
